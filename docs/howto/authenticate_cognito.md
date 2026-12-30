@@ -22,12 +22,13 @@ Steps:
 
     [![Redirect URL](images/cognito-redirect-url.png){ width="500"}](images/cognito-redirect-url.png)
 
-1. Extract the `access_token` using the [online tool](https://regexr.com/6ro69).
+1. Extract the `access_token` using the [online tool](https://regex101.com/extraction).
 
-    1. Clear the top box and paste the URL text into it. The box should show there's 1 match
-    1. The bottom box's content is the extracted `access_token`
+    1. Under Regular Expression enter `^.*access_token=(.*)&expires_in.*$`
+    1. Under Input 1 enter the url you gathered from the previous step
+    1. Under Extraction enter `$1` and copy the value it extracts, this is your access_token
 
-    [![Extract token](images/regexr-token-extraction.png){ width="500"}](images/regexr-token-extraction.png)
+    [![Extract token](images/regex-token-extraction.png){ width="500"}](images/regex-token-extraction.png)
 
 1. Choose and configure one of the following browser extensions to set the authorization header:
 
